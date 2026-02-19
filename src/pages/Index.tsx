@@ -450,15 +450,10 @@ const Index = () => {
       </footer>
        
   
-  <div className="px-2 bg-gray-700">
-  <a 
-    href="https://goarya.dev" 
-    target="_blank" 
-    rel="noopener noreferrer" 
-    className="block lg:ml-[1500px] text-gray-400 lg:text-[12px] hover:text-white transition-colors"
-  >
-    Developed by goarya.dev
-  </a>
+  <div className="px-4 py-4 bg-gray-900 text-center">
+  <p className="text-gray-400 text-sm tracking-wide">
+    Developed by Mahesh Gowd
+  </p>
 </div>
 
      
