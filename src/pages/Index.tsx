@@ -146,31 +146,35 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Header />
 
-      {/* Hero Section */}
-      <section 
-  id="home" 
-  className="relative h-screen flex items-center justify-center overflow-hidden bg-cover bg-center bg-no-repeat"
-  style={{ backgroundImage: `url(${newBgShrimp})` }}
->
-  <div className="absolute inset-0 bg-gradient-hero"></div>
-  <div className='flex flex-col items-center text-center gap-y-5'>
-      <div>
-     <h1 className='font-bodoni text-4xl text-white text-[45px] lg:text-[175px] font-light'>SUMASRI AQUA</h1>
-  </div>
-  <div className='lg:mt-20'>
-     <h2 className='font-bodoni text-4xl text-white text-[20px] lg:text-[40px] font-light'>One of the largest shrimp suppliers in Andhra Pradesh</h2>
-  </div>
-  </div>
-  
-  
-  
-  {/* Content container with proper spacing */}
-  <div className="relative z-10 px-4 sm:px-6 lg:px-8 text-center">
-    {/* Your content goes here */}
+    {/* Hero Section */}
+<section className="relative min-h-screen lg:h-screen flex items-center justify-center overflow-hidden">
+
+  {/* Background Image */}
+  <img 
+    src={newBgShrimp}
+    alt="Shrimp"
+    className="absolute inset-0 w-full h-full object-cover 
+               object-[center_40%] 
+               sm:object-[center_45%] 
+               lg:object-center"
+  />
+
+  {/* Dark Overlay */}
+  <div className="absolute inset-0 bg-black/60"></div>
+
+  {/* Text Content */}
+  <div className="relative z-10 flex flex-col items-center text-center gap-y-6 px-6">
+    
+    <h1 className="font-bodoni text-white text-[40px] sm:text-[60px] md:text-[90px] lg:text-[175px] font-light leading-tight">
+      SUMASRI AQUA
+    </h1>
+
+    <h2 className="font-bodoni text-white text-[16px] sm:text-[18px] md:text-[24px] lg:text-[40px] font-light max-w-lg">
+      One of the largest shrimp suppliers in Andhra Pradesh
+    </h2>
+
   </div>
 </section>
-    
-
 
       {/* About Us Section */}
       <section
