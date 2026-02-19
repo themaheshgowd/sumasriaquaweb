@@ -17,7 +17,7 @@ import brownShrimp from '@/assets/brown-shrimp.jpg';
 import rockShrimp from '@/assets/rock-shrimp.jpg';
 import bgShrimp from '@/assets/mainbgshrimp.jpg'
 import newBgShrimp from '@/assets/newbglanding.jpg'
-import venime from '@/assets/venimeee-removebg-preview.png'
+import venime from '@/assets/venime-new.png'
 import scrampieShrimp from '@/assets/scrampieshrimp.jpg'
 import blackBgImage2 from '@/assets/blackbgimage2.svg'
 import blackTigerShrimp from '@/assets/blacktigershrimp.webp'
@@ -214,7 +214,7 @@ const Index = () => {
       {/* Vannamei Shrimp USP Section */}
      <section
   ref={vannameiRef}
-  className="py-24 px-6 bg-gray-700"
+  className="py-24 px-6 bg-[#0f0f0f]"
 >
   <div className="container mx-auto max-w-6xl">
     <div className="grid md:grid-cols-2 gap-16 items-center">
@@ -238,17 +238,24 @@ const Index = () => {
       </div>
 
       {/* Right Image */}
-      <div
-        className={`relative transition-all duration-1000 ease-out ${
-          vannameiVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
-        }`}
-      >
-        <img
-          src={venime}
-          alt="Premium Vannamei shrimp"
-          className="w-full h-[32rem] md:h-[36rem] object-cover "
-        />
-      </div>
+      {/* Right Image */}
+<div
+  className={`relative md:translate-x-10 transition-all duration-1000 ease-out ${
+    vannameiVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
+  }`}
+>
+  <div className="relative w-full h-[32rem] md:h-[36rem] overflow-hidden">
+
+    <img
+      src={venime}
+      alt="Premium Vannamei shrimp"
+      className="w-full h-full object-cover object-[80%_center] transition-transform duration-500 hover:scale-105"
+    />
+
+    <div className="absolute inset-0 bg-gradient-to-l from-transparent via-transparent to-[#0f0f0f] opacity-80"></div>
+
+  </div>
+</div>
     </div>
   </div>
 </section>
@@ -334,7 +341,7 @@ const Index = () => {
 
 
       {/* Strengths Section */}
-<section className="py-24 px-6 bg-gray-700">
+<section className="py-24 px-6 bg-[#0f0f0f]">
   <div className="container mx-auto max-w-6xl">
     <h2 className="text-3xl md:text-5xl font-bodoni font-light text-center text-white mb-10 tracking-tight">
       OUR STRENGTHS
@@ -381,47 +388,66 @@ const Index = () => {
 
 </section>
 
-     {/* Markets Section */}
-   <div className='w-100 h-100 mt-10'>
-    <h2 className="text-3xl md:text-5xl font-inter font-light text-center text-gray-800 mb-10 tracking-tight font-bodoni">
-      FOUNDERS' DESK
-    </h2>
-    <div className='flex flex-col items-center lg:px-[250px] gap-y-5 lg:gap-y-6 mb-10'>
-      <div>
-          <h1 className='text-2xl lg:text-3xl font-bodoni mb-2'>
-      Relangi Venkata Ramana (RVR)
-    </h1>
-    <p>+91 99593 53714</p>
-    <p className='font-sans'>
-      Founder of Sumasri Aqua, RVR is the guiding force behind the company’s vision and growth. With his leadership and dedication, he has laid the foundation for a sustainable and innovative approach in the aquaculture industry.
-    </p>
-      </div>
-      <div>
-           <h1 className='text-2xl lg:text-3xl font-bodoni mb-2'>
-    Relangi Mahesh Gowd 
-    </h1>
-    <p>+91 63054 81230</p>
-    <p>
-      As the Business Manager and proud son of RVR, Mahesh Gowd continues his father’s legacy with the same passion and commitment. Carrying forward the RVR trademark, he focuses on driving business excellence and ensuring Sumasri Aqua’s steady growth in the market.
-    </p>
-      </div>
-        
-         
-        
+     {/* Founders Section */}
+<section className="py-16 px-6 md:px-20 bg-white">
+
+  <h2 className="text-3xl md:text-5xl font-bodoni font-light text-center text-gray-800 mb-16 tracking-tight">
+    FOUNDERS' DESK
+  </h2>
+
+  <div className="max-w-3xl mx-auto space-y-14">
+
+    {/* Founder 1 */}
+    <div className="space-y-4">
+      <h3 className="text-2xl md:text-3xl font-bodoni text-gray-900">
+        Relangi Venkata Ramana (RVR)
+      </h3>
+
+      <p className="text-lg font-medium text-gray-700">
+        +91 99593 53714
+      </p>
+
+      <p className="text-gray-600 leading-relaxed text-base md:text-lg">
+        Founder of Sumasri Aqua, RVR is the guiding force behind the company’s vision and growth. 
+        With his leadership and dedication, he has laid the foundation for a sustainable and innovative 
+        approach in the aquaculture industry.
+      </p>
     </div>
-    
-   </div>
+
+    {/* Divider */}
+    <div className="border-t border-gray-200"></div>
+
+    {/* Founder 2 */}
+    <div className="space-y-4">
+      <h3 className="text-2xl md:text-3xl font-bodoni text-gray-900">
+        Relangi Mahesh Gowd
+      </h3>
+
+      <p className="text-lg font-medium text-gray-700">
+        +91 63054 81230
+      </p>
+
+      <p className="text-gray-600 leading-relaxed text-base md:text-lg">
+        As the Business Manager and proud son of RVR, Mahesh Gowd continues his father’s legacy 
+        with the same passion and commitment. Carrying forward the RVR trademark, he focuses 
+        on driving business excellence and ensuring Sumasri Aqua’s steady growth in the market.
+      </p>
+    </div>
+
+  </div>
+
+</section>
 
 
 
       {/* Footer / Contact Section */}
-      <footer id="contact" className="py-20 px-6  text-primary-foreground bg-gray-700">
+      <footer id="contact" className="py-24 px-6 bg-[#0f0f0f]">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl md:text-4xl font-light text-center mb-16 tracking-tight font-bodoni">CONTACT US</h2>
+          <h2 className="text-3xl md:text-4xl font-semibold text-white text-center mb-16 tracking-tight font-bodoni">CONTACT US</h2>
           <div className="grid md:grid-cols-3 gap-12 text-center">
             <div className="flex flex-col items-center">
               <MapPin className="w-6 h-6 mb-4 text-accent" />
-              <h3 className="text-lg font-medium mb-4 tracking-tight">Address</h3>
+              <h3 className="text-lg font-semibold mb-4 tracking-tight text-white">Address</h3>
               <p className="text-primary-foreground/75 font-light leading-relaxed">
                 2-223/2 Valasapakala,<br />
                 Kakinada - 533005, AP<br />
@@ -430,15 +456,15 @@ const Index = () => {
             </div>
             <div className="flex flex-col items-center">
               <Phone className="w-6 h-6 mb-4 text-accent" />
-              <h3 className="text-lg font-medium mb-4 tracking-tight">Phone</h3>
+              <h3 className="text-lg font-semibold mb-4 tracking-tight text-white">Phone</h3>
               <p className="text-primary-foreground/75 font-light leading-relaxed">
                +91 99088 57997<br />
                 +91  63054 81230
               </p>
             </div>
             <div className="flex flex-col items-center">
-              <Mail className="w-6 h-6 mb-4 text-accent" />
-              <h3 className="text-lg font-medium mb-4 tracking-tight">Email</h3>
+              <Mail className="w-6 h-6 mb-4 text-accent" /> 
+              <h3 className="text-lg font-semibold mb-4 tracking-tight text-white">Email</h3>
               <p className="text-primary-foreground/75 font-light leading-relaxed">
                 sumasriaqua@gmail.com
               </p>
